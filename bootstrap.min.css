@@ -1,0 +1,3033 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>nova</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260509130039E3F630</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260509130039ZWAKVM</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Tandem Creativo</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Diseño de metodologías colaborativas en proyectos reales</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>María Sánchez Rivas</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Proyecto colaborativo para alumnado de 1º CFGS de Ilustración </value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>nova</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778324278767</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-movq9qla-fd83lqkah</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación del docente</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación del docente</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación del docente</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-movq9qla-fd83lqkah</odePageId>
+      <odeBlockId>block-1778176721242-j7e2orefz</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-movq9qla-fd83lqkah</odePageId>
+          <odeBlockId>block-1778176721242-j7e2orefz</odeBlockId>
+          <odeIdeviceId>idevice-1778176721238-covepvevt</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/IMG_1030.JPG" width="168" height="224" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p>Hola!</p>
+<p>Me llamo María y seré la docente que os acompañe en este proyecto durante las próximas semanas.<br />Mi trabajo será facilitar que este tandem funcione: que dos perfiles distintos encuentren la forma de colaborar, que el conflicto creativo se convierta en mejora del proyecto, y que al final de este proceso tengáis algo que valga la pena no solo para la nota, sino para vuestro portfolio profesional.</p>
+<p><br />Durante estas semanas de trabajo pasaré por el aula, observaré e intervendré solo cuando sea necesario. Lo que sí os daré serán las herramientas necesarias para que podáis resolver vosotros mismos lo que vayáis necesitando.</p>
+<p><br />Cualquier duda sobre técnica, organización o simplemente si el proyecto va por buen camino, aquí estoy. También si detectáis que la colaboración con vuestro compañero o compañera no está funcionando: mejor hablarlo a la mitad del proceso que arrastrarlo hasta la entrega final.</p>
+<p><br />Empezamos...</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778176721238-covepvevt","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/IMG_1030.JPG\" width=\"168\" height=\"224\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p>Hola!</p>\n<p>Me llamo María y seré la docente que os acompañe en este proyecto durante las próximas semanas.<br />Mi trabajo será facilitar que este tandem funcione: que dos perfiles distintos encuentren la forma de colaborar, que el conflicto creativo se convierta en mejora del proyecto, y que al final de este proceso tengáis algo que valga la pena no solo para la nota, sino para vuestro portfolio profesional.</p>\n<p><br />Durante estas semanas de trabajo pasaré por el aula, observaré e intervendré solo cuando sea necesario. Lo que sí os daré serán las herramientas necesarias para que podáis resolver vosotros mismos lo que vayáis necesitando.</p>\n<p><br />Cualquier duda sobre técnica, organización o simplemente si el proyecto va por buen camino, aquí estoy. También si detectáis que la colaboración con vuestro compañero o compañera no está funcionando: mejor hablarlo a la mitad del proceso que arrastrarlo hasta la entrega final.</p>\n<p><br />Empezamos...</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-movq9qlg-fxy2kau07</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>PROYECTO</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PROYECTO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PROYECTO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-movq9qlg-fxy2kau07</odePageId>
+      <odeBlockId>block-1777991202608-5zkf04qfr</odeBlockId>
+      <blockName>Presentación del proyecto</blockName>
+      <iconName>book</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-movq9qlg-fxy2kau07</odePageId>
+          <odeBlockId>block-1777991202608-5zkf04qfr</odeBlockId>
+          <odeIdeviceId>idevice-1777991202606-gjnmiwr6z</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Este proyecto simula un entorno de estudio profesional donde cada pareja funciona como micro-equipo de ilustradores que debe desarrollar un encargo realista como por ejemplo la identidad visual para un festival cultural, una serie editorial para una colección de libros, o una campaña ilustrada para una ONG.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777991202606-gjnmiwr6z","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Este proyecto simula un entorno de estudio profesional donde cada pareja funciona como micro-equipo de ilustradores que debe desarrollar un encargo realista como por ejemplo la identidad visual para un festival cultural, una serie editorial para una colección de libros, o una campaña ilustrada para una ONG.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-movq9qlg-j6lz4vmt6</odePageId>
+  <odeParentPageId>page-movq9qlg-fxy2kau07</odeParentPageId>
+  <pageName>INTRODUCCIÓN</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>INTRODUCCIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>INTRODUCCIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>INTRODUCCIÓN</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-movq9qlg-j6lz4vmt6</odePageId>
+      <odeBlockId>block-1778005623425-y4ay32gou</odeBlockId>
+      <blockName>¿Qué vamos a aprender en este proyecto?</blockName>
+      <iconName>technology</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-movq9qlg-j6lz4vmt6</odePageId>
+          <odeBlockId>block-1778005623425-y4ay32gou</odeBlockId>
+          <odeIdeviceId>idevice-1778005623422-fwt3irbhc</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Mediante este proyecto, se busca que el alumnado adquiera cinco capacidades fundamentales para el ejercicio profesional de la ilustración, especialmente en contextos de trabajo colaborativo donde confluyen diferentes generaciones y tecnologías.</p>
+<p><br /><strong>1ª. Organización del trabajo técnico</strong></p>
+<p>Se pretende que los alumnos diseñen su propio método de trabajo, creando un flujo claro que integre las técnicas analógicas con las digitales de manera cohesionada. No se trata únicamente de utilizar "primero lápiz y luego ordenador", sino de establecer un proceso razonado donde se sepa exactamente qué se produce en cada fase, cómo se nombran los archivos y por qué se toman determinadas decisiones técnicas. Asimismo, se busca que aprendan a preparar su trabajo para que otros puedan continuarlo. Se les enseña a dejar los proyectos ordenados con carpetas estructuradas, capas nombradas correctamente y notas explicativas que permitan a cualquier compañero entrar en el archivo sin necesidad de llamar por teléfono para preguntar dónde está cada cosa.</p>
+<p><br /><strong>2ª. Colaboración profesional con perfiles distintos</strong></p>
+<p>Se busca que el alumnado aprenda a enseñar y a dejarse enseñar. Quien domine las herramientas digitales deberá explicarlas a su compañero mediante pequeñas lecciones estructuradas, con paciencia y sin hacer el trabajo por él. Quien domine el dibujo tradicional deberá pedir ayuda para el ámbito digital sin vergüenza, confiando en que recibirá apoyo sin menosprecio. Se pretende también que aprendan a negociar el liderazgo según la fase del proyecto: quizás uno dirige al inicio porque la idea surge de su dominio del lápiz, pero el otro toma el relevo cuando toca preparar archivos para imprenta. Se busca que gestionen esta asimetría de conocimientos de forma que ninguno dependa permanentemente del otro, sino que ambos amplíen sus capacidades hasta alcanzar autonomía.</p>
+<p><br /><strong>3ª. Gestión de la diversidad generacional como ventaja</strong></p>
+<p>Se pretende que el alumnado valore la diferencia de edad como un recurso profesional. Quienes tengan más experiencia laboral previa aprenderán a ver sus técnicas "tradicionales" (fotograbado, collage manual, dibujos esbozados) como una firma personal diferenciadora, algo que el mercado valora cuando busca distinción frente a lo digital homogéneo. Quienes sean más jóvenes aprenderán a comprender el lenguaje de la ilustración editorial tradicional: a explicar por qué el trabajo digital requiere tanto esfuerzo como el manual, y a traducir las necesidades de clientes que valoran el "error humano" o el "alma" de la pieza. Se busca que ambos perfiles se conviertan en puentes entre generaciones, capaces de traducir entre el mundo de las redes digitales y el de la ilustración clásica.</p>
+<p><br /><strong>4ª. Desarrollo de la identidad profesional </strong></p>
+<p>Se pretende que el alumnado, aprenda a reconstruir su identidad profesional sin negar su pasado. Si viniesen de otros sectores, se busca que integren esas experiencias previas como fortalezas (gestión del estrés, trato con clientes, contactos sectoriales) en lugar de ocultarlas.</p>
+<p><br /><strong>Quinta: adaptabilidad. </strong></p>
+<p>Finalmente, se busca que desarrollen resiliencia ante la obsolescencia tecnológica. Se les enseña que los programas específicos cambian cada pocos años, pero que la capacidad de organizar proyectos, enseñar a compañeros y defender decisiones técnicas permanece. No se les forma para dominar un software concreto, sino para que no teman cuando las herramientas cambien, porque sabrán adaptarse.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778005623422-fwt3irbhc","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Mediante este proyecto, se busca que el alumnado adquiera cinco capacidades fundamentales para el ejercicio profesional de la ilustración, especialmente en contextos de trabajo colaborativo donde confluyen diferentes generaciones y tecnologías.</p>\n<p><br /><strong>1ª. Organización del trabajo técnico</strong></p>\n<p>Se pretende que los alumnos diseñen su propio método de trabajo, creando un flujo claro que integre las técnicas analógicas con las digitales de manera cohesionada. No se trata únicamente de utilizar \"primero lápiz y luego ordenador\", sino de establecer un proceso razonado donde se sepa exactamente qué se produce en cada fase, cómo se nombran los archivos y por qué se toman determinadas decisiones técnicas. Asimismo, se busca que aprendan a preparar su trabajo para que otros puedan continuarlo. Se les enseña a dejar los proyectos ordenados con carpetas estructuradas, capas nombradas correctamente y notas explicativas que permitan a cualquier compañero entrar en el archivo sin necesidad de llamar por teléfono para preguntar dónde está cada cosa.</p>\n<p><br /><strong>2ª. Colaboración profesional con perfiles distintos</strong></p>\n<p>Se busca que el alumnado aprenda a enseñar y a dejarse enseñar. Quien domine las herramientas digitales deberá explicarlas a su compañero mediante pequeñas lecciones estructuradas, con paciencia y sin hacer el trabajo por él. Quien domine el dibujo tradicional deberá pedir ayuda para el ámbito digital sin vergüenza, confiando en que recibirá apoyo sin menosprecio. Se pretende también que aprendan a negociar el liderazgo según la fase del proyecto: quizás uno dirige al inicio porque la idea surge de su dominio del lápiz, pero el otro toma el relevo cuando toca preparar archivos para imprenta. Se busca que gestionen esta asimetría de conocimientos de forma que ninguno dependa permanentemente del otro, sino que ambos amplíen sus capacidades hasta alcanzar autonomía.</p>\n<p><br /><strong>3ª. Gestión de la diversidad generacional como ventaja</strong></p>\n<p>Se pretende que el alumnado valore la diferencia de edad como un recurso profesional. Quienes tengan más experiencia laboral previa aprenderán a ver sus técnicas \"tradicionales\" (fotograbado, collage manual, dibujos esbozados) como una firma personal diferenciadora, algo que el mercado valora cuando busca distinción frente a lo digital homogéneo. Quienes sean más jóvenes aprenderán a comprender el lenguaje de la ilustración editorial tradicional: a explicar por qué el trabajo digital requiere tanto esfuerzo como el manual, y a traducir las necesidades de clientes que valoran el \"error humano\" o el \"alma\" de la pieza. Se busca que ambos perfiles se conviertan en puentes entre generaciones, capaces de traducir entre el mundo de las redes digitales y el de la ilustración clásica.</p>\n<p><br /><strong>4ª. Desarrollo de la identidad profesional </strong></p>\n<p>Se pretende que el alumnado, aprenda a reconstruir su identidad profesional sin negar su pasado. Si viniesen de otros sectores, se busca que integren esas experiencias previas como fortalezas (gestión del estrés, trato con clientes, contactos sectoriales) en lugar de ocultarlas.</p>\n<p><br /><strong>Quinta: adaptabilidad. </strong></p>\n<p>Finalmente, se busca que desarrollen resiliencia ante la obsolescencia tecnológica. Se les enseña que los programas específicos cambian cada pocos años, pero que la capacidad de organizar proyectos, enseñar a compañeros y defender decisiones técnicas permanece. No se les forma para dominar un software concreto, sino para que no teman cuando las herramientas cambien, porque sabrán adaptarse.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-movq9qlh-cxcy6rmzb</odePageId>
+  <odeParentPageId>page-movq9qlg-fxy2kau07</odeParentPageId>
+  <pageName>FASE 1: DIAGNÓSTICO Y ACUERDOS</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>FASE 1: DIAGNÓSTICO Y ACUERDOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>FASE 1: DIAGNÓSTICO Y ACUERDOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-movq9qlh-cxcy6rmzb</odePageId>
+      <odeBlockId>block-1778080202126-nyr0ut1mp</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-movq9qlh-cxcy6rmzb</odePageId>
+          <odeBlockId>block-1778080202126-nyr0ut1mp</odeBlockId>
+          <odeIdeviceId>idevice-1778080202124-1igf5q3k5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/diagnostico_y_acuerdos.png" width="768" height="512" alt="" /></p>
+<p>Antes de ponerse a dibujar, un equipo profesional debe saber con quién trabaja y bajo qué reglas. En esta fase haréis un autodiagnóstico honesto de vuestras capacidades (técnica analógica, dominio digital, experiencia previa, ritmo de trabajo) y redactaréis un contrato de colaboración que regule cómo vais a comunicaros, quién asume qué responsabilidades y cómo resolveréis los desacuerdos.</p>
+<p><br /><strong>¿Qué aprenderás?</strong><br />     - A identificar tu valor diferencial sin vergüenza ni soberbia.<br />     - A negociar roles con alguien que puede tener un perfil muy distinto al tuyo.<br />     - A traducir un encargo genérico en un brief operativo con objetivos claros y entregables definidos.</p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778080202124-1igf5q3k5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/diagnostico_y_acuerdos.png\" width=\"768\" height=\"512\" alt=\"\" /></p>\n<p>Antes de ponerse a dibujar, un equipo profesional debe saber con quién trabaja y bajo qué reglas. En esta fase haréis un autodiagnóstico honesto de vuestras capacidades (técnica analógica, dominio digital, experiencia previa, ritmo de trabajo) y redactaréis un contrato de colaboración que regule cómo vais a comunicaros, quién asume qué responsabilidades y cómo resolveréis los desacuerdos.</p>\n<p><br /><strong>¿Qué aprenderás?</strong><br />     - A identificar tu valor diferencial sin vergüenza ni soberbia.<br />     - A negociar roles con alguien que puede tener un perfil muy distinto al tuyo.<br />     - A traducir un encargo genérico en un brief operativo con objetivos claros y entregables definidos.</p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-movq9qlh-1xrpg0qox</odePageId>
+  <odeParentPageId>page-movq9qlh-cxcy6rmzb</odeParentPageId>
+  <pageName>Tarea 1.1 Análisis de fortalezas y debilidades individuales</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 1.1 Análisis de fortalezas y debilidades individuales</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 1.1 Análisis de fortalezas y debilidades individuales</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-movq9qlh-1xrpg0qox</odePageId>
+      <odeBlockId>block-1778077719383-jsfyflwf9</odeBlockId>
+      <blockName>Tarea a realizar</blockName>
+      <iconName>think</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-movq9qlh-1xrpg0qox</odePageId>
+          <odeBlockId>block-1778077719383-jsfyflwf9</odeBlockId>
+          <odeIdeviceId>idevice-1778077719380-m7uygld72</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Para comenzar el proyecto, miembro de la pareja debe realizar un autodiagnóstico honesto sobre sus capacidades técnicas, creativas y personales. No se trata solo de decir "soy bueno dibujando" o "no sé usar Illustrator", sino de identificar qué aportan al equipo y qué necesitan aprender del compañero.<br />Debemos responder a preguntas como:<br />     ¿Qué técnicas dominas con soltura? (lápiz, acuarela, digital, collage...)<br />     ¿Qué software manejas y a qué nivel?<br />     ¿Qué aspectos del proceso creativo te cuestan más? (planificación, color, composición, presentación...)<br />     ¿Cómo prefieres trabajar: con horarios estrictos o con flexibilidad?<br />     ¿Qué experiencia laboral o vital aportas que pueda enriquecer el proyecto?</p>
+<p>Podéis rellenar vuestra plantilla DAFO en el siguiente enlace: <a href="https://www.canva.com/es_es/plantillas/s/dafo/" target="_blank" rel="noopener" title="">PLANTILLA DAFO</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778077719380-m7uygld72","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Para comenzar el proyecto, miembro de la pareja debe realizar un autodiagnóstico honesto sobre sus capacidades técnicas, creativas y personales. No se trata solo de decir \"soy bueno dibujando\" o \"no sé usar Illustrator\", sino de identificar qué aportan al equipo y qué necesitan aprender del compañero.<br />Debemos responder a preguntas como:<br />     ¿Qué técnicas dominas con soltura? (lápiz, acuarela, digital, collage...)<br />     ¿Qué software manejas y a qué nivel?<br />     ¿Qué aspectos del proceso creativo te cuestan más? (planificación, color, composición, presentación...)<br />     ¿Cómo prefieres trabajar: con horarios estrictos o con flexibilidad?<br />     ¿Qué experiencia laboral o vital aportas que pueda enriquecer el proyecto?</p>\n<p>Podéis rellenar vuestra plantilla DAFO en el siguiente enlace: <a href=\"https://www.canva.com/es_es/plantillas/s/dafo/\" target=\"_blank\" rel=\"noopener\" title=\"\">PLANTILLA DAFO</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-movq9qli-zsmlsfbuo</odePageId>
+  <odeParentPageId>page-movq9qlh-cxcy6rmzb</odeParentPageId>
+  <pageName>Tarea 1.2 Redacción de contrato de colaboración</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 1.2 Redacción de contrato de colaboración</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 1.2 Redacción de contrato de colaboración</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-movq9qli-zsmlsfbuo</odePageId>
+      <odeBlockId>block-1778077806253-f062wz4kz</odeBlockId>
+      <blockName>Tarea a realizar</blockName>
+      <iconName>agreement</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-movq9qli-zsmlsfbuo</odePageId>
+          <odeBlockId>block-1778077806253-f062wz4kz</odeBlockId>
+          <odeIdeviceId>idevice-1778077806251-viqcrkzi6</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Antes de empezar a trabajar, vamos a redactar un documento que regule cómo van a trabajar juntos. Este debe incluir los siguientes puntos:<br />     1. Roles y responsabilidades: ¿Quién se va a encargar de qué? (no tiene que ser 50/50 en todo, pero sí transparente).<br />     2. Reglas de comunicación: ¿Cómo se van a poner en contacto? ¿Cuánto tiempo máximo para responder?<br />     3. Gestión de conflictos: ¿Qué pasa si no están de acuerdo en una decisión creativa? <br />     4. Compromisos de aprendizaje mutuo: El que domina una técnica se compromete a enseñarla; el que no la domina, a practicarla.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778077806251-viqcrkzi6","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Antes de empezar a trabajar, vamos a redactar un documento que regule cómo van a trabajar juntos. Este debe incluir los siguientes puntos:<br />     1. Roles y responsabilidades: ¿Quién se va a encargar de qué? (no tiene que ser 50/50 en todo, pero sí transparente).<br />     2. Reglas de comunicación: ¿Cómo se van a poner en contacto? ¿Cuánto tiempo máximo para responder?<br />     3. Gestión de conflictos: ¿Qué pasa si no están de acuerdo en una decisión creativa? <br />     4. Compromisos de aprendizaje mutuo: El que domina una técnica se compromete a enseñarla; el que no la domina, a practicarla.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-movq9qli-7ncimjcqe</odePageId>
+  <odeParentPageId>page-movq9qlh-cxcy6rmzb</odeParentPageId>
+  <pageName>Tarea 1.3 Definición de brief y objetivos del proyecto</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 1.3 Definición de brief y objetivos del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 1.3 Definición de brief y objetivos del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-movq9qli-7ncimjcqe</odePageId>
+      <odeBlockId>block-1778078011225-bkggu22bj</odeBlockId>
+      <blockName>Tarea a realizar</blockName>
+      <iconName>ask</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-movq9qli-7ncimjcqe</odePageId>
+          <odeBlockId>block-1778078011225-bkggu22bj</odeBlockId>
+          <odeIdeviceId>idevice-1778078011224-wol2sze1n</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Para comenzar a trabajar, vamos a construir el encargo que se vaa desarrollar. El profesor puede proporcionar un brief inicial o pueden crearlo entre todos, pero aquí deben traducirlo a un lenguaje operativo. El brief debe responder a:<br />     - ¿Qué se pide? (identidad visual para festival, colección editorial, campaña para ONG...)<br />     - ¿Para quién? (público objetivo, edad, intereses, nivel cultural).<br />     - ¿Dónde se aplicará? (redes sociales, impresión, merchandising, web...).<br />     - ¿Cuál es el mensaje? (¿qué debe transmitir la ilustración?).<br />     - ¿Qué restricciones técnicas tenemos? (software disponible, tiempo, presupuesto imaginario).<br />     - ¿Cuáles son los entregables concretos? (logotipo, 3 ilustraciones, mockups, dossier...).</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778078011224-wol2sze1n","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Para comenzar a trabajar, vamos a construir el encargo que se vaa desarrollar. El profesor puede proporcionar un brief inicial o pueden crearlo entre todos, pero aquí deben traducirlo a un lenguaje operativo. El brief debe responder a:<br />     - ¿Qué se pide? (identidad visual para festival, colección editorial, campaña para ONG...)<br />     - ¿Para quién? (público objetivo, edad, intereses, nivel cultural).<br />     - ¿Dónde se aplicará? (redes sociales, impresión, merchandising, web...).<br />     - ¿Cuál es el mensaje? (¿qué debe transmitir la ilustración?).<br />     - ¿Qué restricciones técnicas tenemos? (software disponible, tiempo, presupuesto imaginario).<br />     - ¿Cuáles son los entregables concretos? (logotipo, 3 ilustraciones, mockups, dossier...).</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-movq9qli-7ncimjcqe</odePageId>
+      <odeBlockId>block-1778005202364-m0z852wc7</odeBlockId>
+      <blockName>¿Qué es un brief?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-movq9qli-7ncimjcqe</odePageId>
+          <odeBlockId>block-1778005202364-m0z852wc7</odeBlockId>
+          <odeIdeviceId>idevice-1778005202363-otaoomdy4</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://padlet.com/mariasanchez282/proyecto-tandem-creativo-dgivhu1exkxrlgxm/wish/4b3zaMp0Xpb9W2j7" size="2" width="600" height="300" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-movq9qli-7ncimjcqe</odePageId>
+      <odeBlockId>block-1778079942482-nb9gn3pjb</odeBlockId>
+      <blockName>BRIEF plantilla</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-movq9qli-7ncimjcqe</odePageId>
+          <odeBlockId>block-1778079942482-nb9gn3pjb</odeBlockId>
+          <odeIdeviceId>idevice-1778079942480-lylvta8q4</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1778079942480-lylvta8q4" title="Plantilla para realizar un Brief" href="{{context_path}}/content/resources/brief.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/brief.jpg" height="128" width="128" title="Plantilla para realizar un Brief" alt="Plantilla para realizar un Brief" titlelink="" author="María Sánchez Rivas" authorlink="" license="CC0" licenselink="http://creativecommons.org/publicdomain/zero/1.0/deed"/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778079942480-lylvta8q4","img_0":{"img":"{{context_path}}/content/resources/brief.jpg","thumbnail":"{{context_path}}/content/resources/brief.jpg","title":"Plantilla para realizar un Brief","linktitle":"","author":"María Sánchez Rivas","linkauthor":"","license":"CC0"}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-movq9qlj-n9juykgvc</odePageId>
+  <odeParentPageId>page-movq9qlg-fxy2kau07</odeParentPageId>
+  <pageName>FASE 2: INVESTIGACIÓN Y PROPUESTA</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>FASE 2: INVESTIGACIÓN Y PROPUESTA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>FASE 2: INVESTIGACIÓN Y PROPUESTA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-movq9qlj-n9juykgvc</odePageId>
+      <odeBlockId>block-1778081398685-4hod7lfdl</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-movq9qlj-n9juykgvc</odePageId>
+          <odeBlockId>block-1778081398685-4hod7lfdl</odeBlockId>
+          <odeIdeviceId>idevice-1778081398683-7n6ax2y10</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/2. investigacion_y_propuestas.png" width="768" height="512" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p>Ningún ilustrador profesional empieza a dibujar sin investigar. Buscaréis referentes visuales (no para copiar, sino para entender qué funciona en el mercado), construiréis un moodboard que defina la atmósfera del proyecto y redactaréis una propuesta conceptual que justifique por qué esta dirección responde al encargo. Finalmente, presentaréis esa propuesta ante otra pareja que actúa como "cliente".</p>
+<p><br /><strong>¿Qué aprenderás?</strong><br />     - A diferenciar entre inspiración y copia.<br />     - A argumentar decisiones creativas con criterio, no con gustos personales.<br />     - A presentar una idea antes de haberla ejecutado (algo que harás toda tu vida profesional).</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778081398683-7n6ax2y10","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/2. investigacion_y_propuestas.png\" width=\"768\" height=\"512\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p>Ningún ilustrador profesional empieza a dibujar sin investigar. Buscaréis referentes visuales (no para copiar, sino para entender qué funciona en el mercado), construiréis un moodboard que defina la atmósfera del proyecto y redactaréis una propuesta conceptual que justifique por qué esta dirección responde al encargo. Finalmente, presentaréis esa propuesta ante otra pareja que actúa como \"cliente\".</p>\n<p><br /><strong>¿Qué aprenderás?</strong><br />     - A diferenciar entre inspiración y copia.<br />     - A argumentar decisiones creativas con criterio, no con gustos personales.<br />     - A presentar una idea antes de haberla ejecutado (algo que harás toda tu vida profesional).</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-movq9qlk-aqm6i8h7g</odePageId>
+  <odeParentPageId>page-movq9qlj-n9juykgvc</odeParentPageId>
+  <pageName>Tarea 2.1 Investigación de referentes y benchmarking</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 2.1 Investigación de referentes y benchmarking</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 2.1 Investigación de referentes y benchmarking</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-movq9qlk-aqm6i8h7g</odePageId>
+      <odeBlockId>block-1778078467204-t3xiwgq7p</odeBlockId>
+      <blockName>Tarea a realizar</blockName>
+      <iconName>observe</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-movq9qlk-aqm6i8h7g</odePageId>
+          <odeBlockId>block-1778078467204-t3xiwgq7p</odeBlockId>
+          <odeIdeviceId>idevice-1778078467202-idi1c39pf</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Para comenzar esta fase, vamos a buscar y analizar trabajos de otros ilustradores, estudios o proyectos que sean relevantes para su encargo. No se trata de copiar, sino de entender qué funciona y por qué.</p>
+<p>Para ello, vamos a clasificar los referentes en:<br />     - Referentes estilísticos: técnicas, paletas de color, composiciones que les interesan.<br />     - Referentes de sector: cómo resuelven problemas similares otros profesionales.<br />     - Referentes de aplicación: cómo se presenta el trabajo final (mockups, dossier, web).</p>
+<p style="text-align: center;"></p>
+<figure class="exe-figure exe-media position-center license-standard-youtube" style="width: 560px;" id="fig_xbw81c9el"><iframe width="560" height="314" src="https://www.youtube.com/embed/JV-lHebAPTU?si=e_HXmc-Z2c38GH_t" allowfullscreen="allowfullscreen" data-mce-fragment="1"></iframe>
+<figcaption class="figcaption"><span class="title"><em>Investigación dentro del diseño</em></span> <span class="license"><span class="sep">(</span><a href="https://www.youtube.com/static?template=terms" rel="license nofollow noopener" target="_blank">Licencia de YouTube estándar</a><span class="sep">)</span></span></figcaption>
+</figure>
+<p style="text-align: center;"></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778078467202-idi1c39pf","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Para comenzar esta fase, vamos a buscar y analizar trabajos de otros ilustradores, estudios o proyectos que sean relevantes para su encargo. No se trata de copiar, sino de entender qué funciona y por qué.</p>\n<p>Para ello, vamos a clasificar los referentes en:<br />     - Referentes estilísticos: técnicas, paletas de color, composiciones que les interesan.<br />     - Referentes de sector: cómo resuelven problemas similares otros profesionales.<br />     - Referentes de aplicación: cómo se presenta el trabajo final (mockups, dossier, web).</p>\n<p style=\"text-align: center;\"></p>\n<figure class=\"exe-figure exe-media position-center license-standard-youtube\" style=\"width: 560px;\" id=\"fig_xbw81c9el\"><iframe width=\"560\" height=\"314\" src=\"https://www.youtube.com/embed/JV-lHebAPTU?si=e_HXmc-Z2c38GH_t\" allowfullscreen=\"allowfullscreen\" data-mce-fragment=\"1\"></iframe>\n<figcaption class=\"figcaption\"><span class=\"title\"><em>Investigación dentro del diseño</em></span> <span class=\"license\"><span class=\"sep\">(</span><a href=\"https://www.youtube.com/static?template=terms\" rel=\"license nofollow noopener\" target=\"_blank\">Licencia de YouTube estándar</a><span class=\"sep\">)</span></span></figcaption>\n</figure>\n<p style=\"text-align: center;\"></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-movq9qlk-aqm6i8h7g</odePageId>
+      <odeBlockId>block-1778078814913-ufe32lpt9</odeBlockId>
+      <blockName>Cómo investigar en Diseño</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-movq9qlk-aqm6i8h7g</odePageId>
+          <odeBlockId>block-1778078814913-ufe32lpt9</odeBlockId>
+          <odeIdeviceId>idevice-1778078814912-ne8es70e9</odeIdeviceId>
+          <odeIdeviceTypeName>udl-content</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-udlContent exe-udlContent-engagement"><section class="exe-udlContent-block js-hidden"><header class="exe-udlContent-header"><h2 style="display:none;">Investigar en diseño</h2></header><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p><a href="https://www.youtube.com/live/JV-lHebAPTU?si=nCirzyAnN7sU8dBK" title="Investigación en Diseño">https://www.youtube.com/live/JV-lHebAPTU?si=nCirzyAnN7sU8dBK</a></p></div></div></section></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-movq9qlk-vrjrw68rd</odePageId>
+  <odeParentPageId>page-movq9qlj-n9juykgvc</odeParentPageId>
+  <pageName>Tarea 2.2 Mooboard y propuesta conceptual</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 2.2 Mooboard y propuesta conceptual</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 2.2 Mooboard y propuesta conceptual</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-movq9qlk-vrjrw68rd</odePageId>
+      <odeBlockId>block-1778078994200-tsrwyanz4</odeBlockId>
+      <blockName>Tarea a realizar</blockName>
+      <iconName>competencies</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-movq9qlk-vrjrw68rd</odePageId>
+          <odeBlockId>block-1778078994200-tsrwyanz4</odeBlockId>
+          <odeIdeviceId>idevice-1778078994199-7oznn82ea</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Tras la investigación inicial, vamos a sintetizar todas las ideas en un moodboard coherente que defina la dirección visual del proyecto.</p>
+<p>Este debe incluir:</p>
+<p>     - Paleta de colores (con códigos hexadecimales).<br />     - Tipografías de referencia (aunque no sean definitivas).<br />     - Texturas y técnicas (¿digital puro, mixto, analógico escaneado?).<br />     - Fotografías, ilustraciones o elementos que definan la atmósfera.<br />     - 3-5 adjetivos que describan el tono (ej: "orgánico, nostálgico, vibrante, minimalista, artesanal").</p>
+<p><br />Además, hay que  redactar una propuesta conceptual de 200-300 palabras que explique:<br />     - ¿Qué idea central vertebra el proyecto?<br />     - ¿Por qué esta dirección responde al brief?<br />     - ¿Cómo se va a inegrar lo analógico y lo digital en esta propuesta?</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778078994199-7oznn82ea","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Tras la investigación inicial, vamos a sintetizar todas las ideas en un moodboard coherente que defina la dirección visual del proyecto.</p>\n<p>Este debe incluir:</p>\n<p>     - Paleta de colores (con códigos hexadecimales).<br />     - Tipografías de referencia (aunque no sean definitivas).<br />     - Texturas y técnicas (¿digital puro, mixto, analógico escaneado?).<br />     - Fotografías, ilustraciones o elementos que definan la atmósfera.<br />     - 3-5 adjetivos que describan el tono (ej: \"orgánico, nostálgico, vibrante, minimalista, artesanal\").</p>\n<p><br />Además, hay que  redactar una propuesta conceptual de 200-300 palabras que explique:<br />     - ¿Qué idea central vertebra el proyecto?<br />     - ¿Por qué esta dirección responde al brief?<br />     - ¿Cómo se va a inegrar lo analógico y lo digital en esta propuesta?</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-movq9qlk-vrjrw68rd</odePageId>
+      <odeBlockId>block-1778078944403-1qarv5sz0</odeBlockId>
+      <blockName>Cómo hacer un gran Moodboard</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-movq9qlk-vrjrw68rd</odePageId>
+          <odeBlockId>block-1778078944403-1qarv5sz0</odeBlockId>
+          <odeIdeviceId>idevice-1778078944401-morz7vkej</odeIdeviceId>
+          <odeIdeviceTypeName>udl-content</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-udlContent exe-udlContent-engagement"><section class="exe-udlContent-block js-hidden"><header class="exe-udlContent-header"><h2 style="display:none;">Moodboard</h2></header><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p><a href="https://youtu.be/ingsIhwCChs?si=-WCStix1_Fn0CjIi" title="Moodboard">https://youtu.be/ingsIhwCChs?si=-WCStix1_Fn0CjIi</a></p></div></div></section></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-movq9qll-kd9sncyjr</odePageId>
+  <odeParentPageId>page-movq9qlj-n9juykgvc</odeParentPageId>
+  <pageName>Tarea 2.3 Presentación de propuesta al cliente</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 2.3 Presentación de propuesta al cliente</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 2.3 Presentación de propuesta al cliente</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-movq9qll-kd9sncyjr</odePageId>
+      <odeBlockId>block-1778079258981-pjlsgqucl</odeBlockId>
+      <blockName>Tarea a realizar</blockName>
+      <iconName>present</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-movq9qll-kd9sncyjr</odePageId>
+          <odeBlockId>block-1778079258981-pjlsgqucl</odeBlockId>
+          <odeIdeviceId>idevice-1778079258980-4supgrw39</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Ya estamos listos para preparar y realizar una presentación oral de su propuesta ante otra pareja que actúa como "cliente". La presentación debe durar entre 5-10 minutos e incluir:<br />     - Contexto: resumen del brief y del público objetivo.<br />     - Investigación: 2-3 referentes clave y por qué los han elegido.<br />     - Concepto: la idea central explicada con claridad.<br />     - Moodboard: la dirección visual propuesta.<br />     - Plan de trabajo: fases y entregables previstos.<br />     - Preguntas: abrir a dudas o feedback del "cliente".</p>
+<p><br /></p>
+<figure class="exe-figure exe-media position-center license-standard-youtube" style="width: 560px;"><iframe width="560" height="314" src="https://www.youtube.com/embed/4GJ8VR0KFkY?si=YBmH-OyOvlerACav" allowfullscreen="allowfullscreen"></iframe>
+<figcaption class="figcaption"><span class="title"><em>Cómo crear presentaciones creativas con Power Point</em></span> <span class="license"><span class="sep">(</span><a href="https://www.youtube.com/static?template=terms" rel="license nofollow noopener" target="_blank">Licencia de YouTube estándar</a><span class="sep">)</span></span></figcaption>
+</figure>
+<p><br /></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778079258980-4supgrw39","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Ya estamos listos para preparar y realizar una presentación oral de su propuesta ante otra pareja que actúa como \"cliente\". La presentación debe durar entre 5-10 minutos e incluir:<br />     - Contexto: resumen del brief y del público objetivo.<br />     - Investigación: 2-3 referentes clave y por qué los han elegido.<br />     - Concepto: la idea central explicada con claridad.<br />     - Moodboard: la dirección visual propuesta.<br />     - Plan de trabajo: fases y entregables previstos.<br />     - Preguntas: abrir a dudas o feedback del \"cliente\".</p>\n<p><br /></p>\n<figure class=\"exe-figure exe-media position-center license-standard-youtube\" style=\"width: 560px;\"><iframe width=\"560\" height=\"314\" src=\"https://www.youtube.com/embed/4GJ8VR0KFkY?si=YBmH-OyOvlerACav\" allowfullscreen=\"allowfullscreen\"></iframe>\n<figcaption class=\"figcaption\"><span class=\"title\"><em>Cómo crear presentaciones creativas con Power Point</em></span> <span class=\"license\"><span class=\"sep\">(</span><a href=\"https://www.youtube.com/static?template=terms\" rel=\"license nofollow noopener\" target=\"_blank\">Licencia de YouTube estándar</a><span class=\"sep\">)</span></span></figcaption>\n</figure>\n<p><br /></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-movq9qll-js4xdom45</odePageId>
+  <odeParentPageId>page-movq9qlg-fxy2kau07</odeParentPageId>
+  <pageName>FASE 3: DESARROLLO Y REVISIÓN</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>FASE 3: DESARROLLO Y REVISIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>FASE 3: DESARROLLO Y REVISIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-movq9qll-js4xdom45</odePageId>
+      <odeBlockId>block-1778081424956-221nojzy8</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-movq9qll-js4xdom45</odePageId>
+          <odeBlockId>block-1778081424956-221nojzy8</odeBlockId>
+          <odeIdeviceId>idevice-1778081424955-ev4ds32mz</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/3. desarrollo_y_revisiones.png" width="768" height="512" alt="" /></p>
+<p>Aquí se produce el trabajo real. Desarrollaréis varias propuestas visuales, las organizaréis con una estructura de carpetas y nomenclatura profesional, y las someteréis a revisiones entre pares (feedback cruzado con otra pareja). Este intercambio no es una opinión de "me gusta/no me gusta": es una revisión de dirección de arte donde os ayudáis a ver fallos que el propio equipo no detecta. Tras incorporar ese feedback, optimizaréis los archivos para su entrega final.<br /></p>
+<p><strong>¿Qué aprenderás?</strong><br />     - A organizar un proyecto para que otro compañero pueda continuarlo sin llamarte por teléfono.<br />     - A recibir crítica constructiva sin defensiva y a darla sin agredir.<br />     - A iterar: el primer boceto raramente es el definitivo, y eso no es fracaso, es proceso.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778081424955-ev4ds32mz","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/3. desarrollo_y_revisiones.png\" width=\"768\" height=\"512\" alt=\"\" /></p>\n<p>Aquí se produce el trabajo real. Desarrollaréis varias propuestas visuales, las organizaréis con una estructura de carpetas y nomenclatura profesional, y las someteréis a revisiones entre pares (feedback cruzado con otra pareja). Este intercambio no es una opinión de \"me gusta/no me gusta\": es una revisión de dirección de arte donde os ayudáis a ver fallos que el propio equipo no detecta. Tras incorporar ese feedback, optimizaréis los archivos para su entrega final.<br /></p>\n<p><strong>¿Qué aprenderás?</strong><br />     - A organizar un proyecto para que otro compañero pueda continuarlo sin llamarte por teléfono.<br />     - A recibir crítica constructiva sin defensiva y a darla sin agredir.<br />     - A iterar: el primer boceto raramente es el definitivo, y eso no es fracaso, es proceso.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-movq9qlm-lv2krcfi4</odePageId>
+  <odeParentPageId>page-movq9qll-js4xdom45</odeParentPageId>
+  <pageName>Tarea 3.1 Desarrollo de propuestas visuales</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 3.1 Desarrollo de propuestas visuales</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 3.1 Desarrollo de propuestas visuales</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-movq9qlm-lv2krcfi4</odePageId>
+      <odeBlockId>block-1778081931964-ki46uh4dz</odeBlockId>
+      <blockName>Tarea a realizar</blockName>
+      <iconName>collaborative</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-movq9qlm-lv2krcfi4</odePageId>
+          <odeBlockId>block-1778081931964-ki46uh4dz</odeBlockId>
+          <odeIdeviceId>idevice-1778081931961-fmijdl8fp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Para el desarrollo de las propuestas es fundamental que trabajemos con organización profesional desde el primer día. por ello, deberemos tener en cuenta los siguientes elementos:<br />     Estructura de carpetas: 01_Brief / 02_Investigación / 03_Bocetos / 04_Producción / 05_Entregas / 06_Documentación.<br />     Nombrado de archivos: Fecha_Proyecto_Versión_Iniciales (ej: 250506_FestivalV1_MS).<br />     Capas nombradas en archivos de Illustrator/Procreate.<br />     Documentación de decisiones: nota de texto adjunta explicando por qué se eligió una técnica, un color, una composición.<br /></p>
+<figure class="exe-figure exe-media position-center license-standard-youtube" style="width: 560px;" id="fig_opd6efpff"><iframe width="560" height="314" src="https://www.youtube.com/embed/nEIxT-gm0x4?si=rRqmaxsOd7P_N9vp" allowfullscreen="allowfullscreen" data-mce-fragment="1"></iframe>
+<figcaption class="figcaption"><span class="title"><em>Cómo organizar tus proyectos en Diseño Gráfico</em></span> <span class="license"><span class="sep">(</span><a href="https://www.youtube.com/static?template=terms" rel="license nofollow noopener" target="_blank">Licencia de YouTube estándar</a><span class="sep">)</span></span></figcaption>
+</figure>
+<p>Se deben desarrollar al menos 2-3 propuestas visuales para el cliente antes de decantarse por la definitiva. Cada propuesta debe explorar un enfoque distinto (ej: una más analógica, una más digital, una mixta).</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778081931961-fmijdl8fp","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Para el desarrollo de las propuestas es fundamental que trabajemos con organización profesional desde el primer día. por ello, deberemos tener en cuenta los siguientes elementos:<br />     Estructura de carpetas: 01_Brief / 02_Investigación / 03_Bocetos / 04_Producción / 05_Entregas / 06_Documentación.<br />     Nombrado de archivos: Fecha_Proyecto_Versión_Iniciales (ej: 250506_FestivalV1_MS).<br />     Capas nombradas en archivos de Illustrator/Procreate.<br />     Documentación de decisiones: nota de texto adjunta explicando por qué se eligió una técnica, un color, una composición.<br /></p>\n<figure class=\"exe-figure exe-media position-center license-standard-youtube\" style=\"width: 560px;\" id=\"fig_opd6efpff\"><iframe width=\"560\" height=\"314\" src=\"https://www.youtube.com/embed/nEIxT-gm0x4?si=rRqmaxsOd7P_N9vp\" allowfullscreen=\"allowfullscreen\" data-mce-fragment=\"1\"></iframe>\n<figcaption class=\"figcaption\"><span class=\"title\"><em>Cómo organizar tus proyectos en Diseño Gráfico</em></span> <span class=\"license\"><span class=\"sep\">(</span><a href=\"https://www.youtube.com/static?template=terms\" rel=\"license nofollow noopener\" target=\"_blank\">Licencia de YouTube estándar</a><span class=\"sep\">)</span></span></figcaption>\n</figure>\n<p>Se deben desarrollar al menos 2-3 propuestas visuales para el cliente antes de decantarse por la definitiva. Cada propuesta debe explorar un enfoque distinto (ej: una más analógica, una más digital, una mixta).</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-movq9qlm-n2gv1omx5</odePageId>
+  <odeParentPageId>page-movq9qll-js4xdom45</odeParentPageId>
+  <pageName>Tarea 3.2 Revisiones entre pares</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 3.2 Revisiones entre pares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 3.2 Revisiones entre pares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-movq9qlm-n2gv1omx5</odePageId>
+      <odeBlockId>block-1778082159625-naiyqtijp</odeBlockId>
+      <blockName>Tarea a realizar</blockName>
+      <iconName>observe</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-movq9qlm-n2gv1omx5</odePageId>
+          <odeBlockId>block-1778082159625-naiyqtijp</odeBlockId>
+          <odeIdeviceId>idevice-1778082159623-2qqjbzpj8</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En este punto, vamos a intercambiar proyectos con otra pareja y ofrecer feedback constructivo. No vale con "me gusta" o "no me gusta". Deben usar el modelo "Qué funciona / Qué cuestiona / Qué sugerir":<br />     - Qué funciona: ¿Qué elementos visuales o conceptuales son más sólidos?<br />     - Qué cuestiona: ¿Qué aspectos no responden bien al brief o generan confusión?<br />     - Qué sugerir: Propuestas concretas de mejora (no quejas, soluciones).</p>
+<p><br />Para ello, debéis presentar el trabajo de la otra pareja como si fueseis sus "creative directors" y recibir el feedback con actitud profesional, sin defensiva.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778082159623-2qqjbzpj8","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En este punto, vamos a intercambiar proyectos con otra pareja y ofrecer feedback constructivo. No vale con \"me gusta\" o \"no me gusta\". Deben usar el modelo \"Qué funciona / Qué cuestiona / Qué sugerir\":<br />     - Qué funciona: ¿Qué elementos visuales o conceptuales son más sólidos?<br />     - Qué cuestiona: ¿Qué aspectos no responden bien al brief o generan confusión?<br />     - Qué sugerir: Propuestas concretas de mejora (no quejas, soluciones).</p>\n<p><br />Para ello, debéis presentar el trabajo de la otra pareja como si fueseis sus \"creative directors\" y recibir el feedback con actitud profesional, sin defensiva.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-movq9qln-zfz9z6h7a</odePageId>
+  <odeParentPageId>page-movq9qll-js4xdom45</odeParentPageId>
+  <pageName>Tarea 3.3 Optimización del proyecto</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 3.3 Optimización del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 3.3 Optimización del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-movq9qln-zfz9z6h7a</odePageId>
+      <odeBlockId>block-1778082294777-8tzjj9szv</odeBlockId>
+      <blockName>Tarea a realizar</blockName>
+      <iconName>pieces</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-movq9qln-zfz9z6h7a</odePageId>
+          <odeBlockId>block-1778082294777-8tzjj9szv</odeBlockId>
+          <odeIdeviceId>idevice-1778082294777-mi1cd8w4p</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Para finalizar esta fase, deberéis incorporar el feedback recibido y pulir el proyecto para su entrega final. Esto incluye:<br />     - Revisar coherencia visual entre todos los elementos.<br />     - Optimizar archivos para su uso (resolución correcta, formatos adecuados: PDF para imprenta, PNG/JPG para web).<br />     - Preparar mockups que muestren el trabajo en contexto real (libro, cartel, merchandising...).<br />     - Completar un checklist de entrega que asegure que nada falta.<br />     - Documentar el proceso con fotos de bocetos, capturas de pantalla del workflow, notas de decisión.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778082294777-mi1cd8w4p","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Para finalizar esta fase, deberéis incorporar el feedback recibido y pulir el proyecto para su entrega final. Esto incluye:<br />     - Revisar coherencia visual entre todos los elementos.<br />     - Optimizar archivos para su uso (resolución correcta, formatos adecuados: PDF para imprenta, PNG/JPG para web).<br />     - Preparar mockups que muestren el trabajo en contexto real (libro, cartel, merchandising...).<br />     - Completar un checklist de entrega que asegure que nada falta.<br />     - Documentar el proceso con fotos de bocetos, capturas de pantalla del workflow, notas de decisión.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-movq9qln-v3k46i0j1</odePageId>
+  <odeParentPageId>page-movq9qlg-fxy2kau07</odeParentPageId>
+  <pageName>FASE 4: ENTREGA FINAL</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>FASE 4: ENTREGA FINAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>FASE 4: ENTREGA FINAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-movq9qln-v3k46i0j1</odePageId>
+      <odeBlockId>block-1778081465547-n2p28tkkn</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-movq9qln-v3k46i0j1</odePageId>
+          <odeBlockId>block-1778081465547-n2p28tkkn</odeBlockId>
+          <odeIdeviceId>idevice-1778081465546-aor7f6efp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/4. trabajo_final.png" width="768" height="512" alt="" /></p>
+<p>Un proyecto no termina cuando se acaba la ilustración: termina cuando se documenta, presenta y evalúa. Prepararéis un dossier profesional que cuente todo el proceso (investigación, bocetos, decisiones técnicas, resultado final en mockups), defenderéis el proyecto ante el grupo en una presentación oral, y completaréis una autoevaluación y coevaluación honesta sobre cómo ha funcionado la colaboración.<br /></p>
+<p><strong>¿Qué aprenderás?</strong><br />    - Que el portfolio no es solo el resultado bonito: es la demostración de que sabes gestionar un proceso.<br />    - A presentar tu trabajo con la misma solvencia con la que lo dibujas.<br />    - A reflexionar sobre tu aprendizaje para que el próximo proyecto sea mejor.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778081465546-aor7f6efp","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/4. trabajo_final.png\" width=\"768\" height=\"512\" alt=\"\" /></p>\n<p>Un proyecto no termina cuando se acaba la ilustración: termina cuando se documenta, presenta y evalúa. Prepararéis un dossier profesional que cuente todo el proceso (investigación, bocetos, decisiones técnicas, resultado final en mockups), defenderéis el proyecto ante el grupo en una presentación oral, y completaréis una autoevaluación y coevaluación honesta sobre cómo ha funcionado la colaboración.<br /></p>\n<p><strong>¿Qué aprenderás?</strong><br />    - Que el portfolio no es solo el resultado bonito: es la demostración de que sabes gestionar un proceso.<br />    - A presentar tu trabajo con la misma solvencia con la que lo dibujas.<br />    - A reflexionar sobre tu aprendizaje para que el próximo proyecto sea mejor.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-movq9qlo-6pkk3d1ou</odePageId>
+  <odeParentPageId>page-movq9qln-v3k46i0j1</odeParentPageId>
+  <pageName>Tarea 4.1 Preparación de dossier profesional</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 4.1 Preparación de dossier profesional</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 4.1 Preparación de dossier profesional</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-movq9qlo-6pkk3d1ou</odePageId>
+      <odeBlockId>block-1778082431005-veda3b7v9</odeBlockId>
+      <blockName>Tarea a realizar</blockName>
+      <iconName>passport</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-movq9qlo-6pkk3d1ou</odePageId>
+          <odeBlockId>block-1778082431005-veda3b7v9</odeBlockId>
+          <odeIdeviceId>idevice-1778082431003-j5c0nke6l</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Con todos los elementos anteriores, vamos a crear un documento profesional que cuente el proyecto de principio a fin. El dossier debe incluir:<br />     1. Portada con título del proyecto y nombres.<br />     2. Resumen del brief (1 página).<br />     3. Proceso de investigación (referentes, moodboard).<br />     4. Desarrollo conceptual (bocetos, alternativas descartadas con justificación).<br />     5. Solución final (ilustraciones en alta calidad, aplicaciones en mockups).<br />     6. Reflexión técnica: ¿qué herramientas se usaron y por qué? ¿cómo se organizó el trabajo en equipo?<br />     7. Créditos y agradecimientos.</p>
+<p><br />El diseño del dossier debe ser tan cuidado como el proyecto que contiene: tipografía coherente, márgenes, jerarquía visual.</p>
+<figure class="exe-figure exe-media position-center license-standard-youtube" style="width: 560px;" id="fig_vcy9r0g1e"><iframe width="560" height="314" src="https://www.youtube.com/embed/W69I65RbhLo?si=1mMJU0f6U41kfD40" allowfullscreen="allowfullscreen" data-mce-fragment="1"></iframe>
+<figcaption class="figcaption"><span class="title"><em>Cómo hacer un dossier artístico</em></span> <span class="license"><span class="sep">(</span><a href="https://www.youtube.com/static?template=terms" rel="license nofollow noopener" target="_blank">Licencia de YouTube estándar</a><span class="sep">)</span></span></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778082431003-j5c0nke6l","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Con todos los elementos anteriores, vamos a crear un documento profesional que cuente el proyecto de principio a fin. El dossier debe incluir:<br />     1. Portada con título del proyecto y nombres.<br />     2. Resumen del brief (1 página).<br />     3. Proceso de investigación (referentes, moodboard).<br />     4. Desarrollo conceptual (bocetos, alternativas descartadas con justificación).<br />     5. Solución final (ilustraciones en alta calidad, aplicaciones en mockups).<br />     6. Reflexión técnica: ¿qué herramientas se usaron y por qué? ¿cómo se organizó el trabajo en equipo?<br />     7. Créditos y agradecimientos.</p>\n<p><br />El diseño del dossier debe ser tan cuidado como el proyecto que contiene: tipografía coherente, márgenes, jerarquía visual.</p>\n<figure class=\"exe-figure exe-media position-center license-standard-youtube\" style=\"width: 560px;\" id=\"fig_vcy9r0g1e\"><iframe width=\"560\" height=\"314\" src=\"https://www.youtube.com/embed/W69I65RbhLo?si=1mMJU0f6U41kfD40\" allowfullscreen=\"allowfullscreen\" data-mce-fragment=\"1\"></iframe>\n<figcaption class=\"figcaption\"><span class=\"title\"><em>Cómo hacer un dossier artístico</em></span> <span class=\"license\"><span class=\"sep\">(</span><a href=\"https://www.youtube.com/static?template=terms\" rel=\"license nofollow noopener\" target=\"_blank\">Licencia de YouTube estándar</a><span class=\"sep\">)</span></span></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-movq9qlo-84aua6j5m</odePageId>
+  <odeParentPageId>page-movq9qln-v3k46i0j1</odeParentPageId>
+  <pageName>Tarea 4.2 Presentación final y defensa del proyecto</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 4.2 Presentación final y defensa del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 4.2 Presentación final y defensa del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-movq9qlo-84aua6j5m</odePageId>
+      <odeBlockId>block-1778082557671-dgw76xoew</odeBlockId>
+      <blockName>Tarea a realizar</blockName>
+      <iconName>present</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-movq9qlo-84aua6j5m</odePageId>
+          <odeBlockId>block-1778082557671-dgw76xoew</odeBlockId>
+          <odeIdeviceId>idevice-1778082557669-jo4ra4z8m</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Ahora, vamos a defender el proyecto ante el grupo y el profesorado. La presentación final debe demostrar no solo el resultado, sino el proceso y las decisiones tomadas. Estructura recomendada:<br />1. Introducción: quiénes son, qué encargo recibieron.<br />2. El reto: ¿qué dificultades anticiparon?<br />3. El proceso: investigación, bocetos, pruebas, errores y correcciones.<br />4. La solución: muestra del trabajo final con mockups.<br />5. Aprendizajes: qué han aprendido del compañero, de la técnica, de la gestión.<br />Q&amp;A: responder preguntas del tribunal.</p>
+<p><br />Es muy imporante que ensayéis la presentación para ajustar bien los tiempos (10-15 minutos) y que repartáis la palabra equitativamente.</p>
+<figure class="exe-figure exe-media position-center license-standard-youtube" style="width: 560px;" id="fig_t3jwzo6h2"><iframe width="560" height="314" src="https://www.youtube.com/embed/LvmKDlI33Rg?si=wn4M0-yZGhkovuIn" allowfullscreen="allowfullscreen" data-mce-fragment="1"></iframe>
+<figcaption class="figcaption"><span class="title"><em>Cómo hacer presentaciones efectivas</em></span> <span class="license"><span class="sep">(</span><a href="https://www.youtube.com/static?template=terms" rel="license nofollow noopener" target="_blank">Licencia de YouTube estándar</a><span class="sep">)</span></span></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778082557669-jo4ra4z8m","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Ahora, vamos a defender el proyecto ante el grupo y el profesorado. La presentación final debe demostrar no solo el resultado, sino el proceso y las decisiones tomadas. Estructura recomendada:<br />1. Introducción: quiénes son, qué encargo recibieron.<br />2. El reto: ¿qué dificultades anticiparon?<br />3. El proceso: investigación, bocetos, pruebas, errores y correcciones.<br />4. La solución: muestra del trabajo final con mockups.<br />5. Aprendizajes: qué han aprendido del compañero, de la técnica, de la gestión.<br />Q&amp;A: responder preguntas del tribunal.</p>\n<p><br />Es muy imporante que ensayéis la presentación para ajustar bien los tiempos (10-15 minutos) y que repartáis la palabra equitativamente.</p>\n<figure class=\"exe-figure exe-media position-center license-standard-youtube\" style=\"width: 560px;\" id=\"fig_t3jwzo6h2\"><iframe width=\"560\" height=\"314\" src=\"https://www.youtube.com/embed/LvmKDlI33Rg?si=wn4M0-yZGhkovuIn\" allowfullscreen=\"allowfullscreen\" data-mce-fragment=\"1\"></iframe>\n<figcaption class=\"figcaption\"><span class=\"title\"><em>Cómo hacer presentaciones efectivas</em></span> <span class=\"license\"><span class=\"sep\">(</span><a href=\"https://www.youtube.com/static?template=terms\" rel=\"license nofollow noopener\" target=\"_blank\">Licencia de YouTube estándar</a><span class=\"sep\">)</span></span></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-movq9qlp-lvjg4t3rc</odePageId>
+  <odeParentPageId>page-movq9qln-v3k46i0j1</odeParentPageId>
+  <pageName>Tarea 4.3 Autoevaluación y coevaluación</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 4.3 Autoevaluación y coevaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 4.3 Autoevaluación y coevaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-movq9qlp-lvjg4t3rc</odePageId>
+      <odeBlockId>block-1778082807224-23dj09g3a</odeBlockId>
+      <blockName>Tarea a realizar</blockName>
+      <iconName>discuss</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-movq9qlp-lvjg4t3rc</odePageId>
+          <odeBlockId>block-1778082807224-23dj09g3a</odeBlockId>
+          <odeIdeviceId>idevice-1778082807222-802frw0fc</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Para finalizar el proyecto, vamos a realizar dos evaluaciones: una autoevaluación personal y una coevaluación por parejas.  </p>
+<p>Instrucciones:</p>
+<p>Lee cada afirmación y valora el grado en que se cumple utilizando la siguiente escala:</p>
+<p>1 = Totalmente en desacuerdo<br />2 = En desacuerdo<br />3 = Ni de acuerdo ni en desacuerdo<br />4 = De acuerdo<br />5 = Totalmente de acuerdo</p>
+<p>Contesta con honestidad. Este cuestionario no busca penalizar, sino comprender cómo ha sido el proceso de trabajo.</p>
+<p><br /></p>
+<p><img src="{{context_path}}/content/resources/BLOQUE 1.jpg" width="762" height="658" alt="" /></p>
+<p><img src="{{context_path}}/content/resources/BLOQUE 2.jpg" width="765" height="535" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778082807222-802frw0fc","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Para finalizar el proyecto, vamos a realizar dos evaluaciones: una autoevaluación personal y una coevaluación por parejas.  </p>\n<p>Instrucciones:</p>\n<p>Lee cada afirmación y valora el grado en que se cumple utilizando la siguiente escala:</p>\n<p>1 = Totalmente en desacuerdo<br />2 = En desacuerdo<br />3 = Ni de acuerdo ni en desacuerdo<br />4 = De acuerdo<br />5 = Totalmente de acuerdo</p>\n<p>Contesta con honestidad. Este cuestionario no busca penalizar, sino comprender cómo ha sido el proceso de trabajo.</p>\n<p><br /></p>\n<p><img src=\"{{context_path}}/content/resources/BLOQUE 1.jpg\" width=\"762\" height=\"658\" alt=\"\" /></p>\n<p><img src=\"{{context_path}}/content/resources/BLOQUE 2.jpg\" width=\"765\" height=\"535\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-movq9qlp-mtgxu9b04</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>GUÍA DIDÁCTICA</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778176908594-480tutal2</odePageId>
+  <odeParentPageId>page-movq9qlp-mtgxu9b04</odeParentPageId>
+  <pageName>ORGANIGRAMA</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>ORGANIGRAMA</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778176908594-480tutal2</odePageId>
+      <odeBlockId>block-1778176933914-8mhpg9znj</odeBlockId>
+      <blockName></blockName>
+      <iconName>competencies</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778176908594-480tutal2</odePageId>
+          <odeBlockId>block-1778176933914-8mhpg9znj</odeBlockId>
+          <odeIdeviceId>idevice-1777992002729-scpj8xj2c</odeIdeviceId>
+          <odeIdeviceTypeName>udl-content</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-udlContent exe-udlContent-engagement"><section class="exe-udlContent-block js-hidden"><header class="exe-udlContent-header"><h2 style="display:none;">ORGANIGRAMA</h2></header><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p><a href="https://canva.link/rciih6zaingj5ai" title=""><img src="{{context_path}}/content/resources/Línea temporal.pdf" alt="">Enlace a CANVA</a></p></div></div></section></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-movq9qlp-19ss6ve5c</odePageId>
+  <odeParentPageId>page-movq9qlp-mtgxu9b04</odeParentPageId>
+  <pageName>EVALUACIÓN</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>EVALUACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>EVALUACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-movq9qlp-19ss6ve5c</odePageId>
+      <odeBlockId>block-1778004375298-6uj1rbi9k</odeBlockId>
+      <blockName>Evaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-movq9qlp-19ss6ve5c</odePageId>
+          <odeBlockId>block-1778004375298-6uj1rbi9k</odeBlockId>
+          <odeIdeviceId>idevice-1778004375296-ns9gsu5a2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La evaluación de este proyecto está concebida como un proceso continuo, formativo e integrador, orientado a valorar tanto los resultados obtenidos como el proceso de aprendizaje desarrollado por el alumnado.</p>
+<p>Este enfoque responde a la naturaleza del proyecto, en el que no solo se pretende la adquisición de destrezas técnicas, sino también el desarrollo de competencias profesionales vinculadas al ámbito de la ilustración, tales como la organización del trabajo, la colaboración en equipos heterogéneos, la toma de decisiones fundamentadas y la capacidad de adaptación a contextos cambiantes.</p>
+<p>En este sentido, la evaluación no se limita a la valoración del producto final, sino que incorpora instrumentos que permiten analizar el proceso de trabajo, la evolución del alumnado y su implicación en el desarrollo del proyecto.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778004375296-ns9gsu5a2","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La evaluación de este proyecto está concebida como un proceso continuo, formativo e integrador, orientado a valorar tanto los resultados obtenidos como el proceso de aprendizaje desarrollado por el alumnado.</p>\n<p>Este enfoque responde a la naturaleza del proyecto, en el que no solo se pretende la adquisición de destrezas técnicas, sino también el desarrollo de competencias profesionales vinculadas al ámbito de la ilustración, tales como la organización del trabajo, la colaboración en equipos heterogéneos, la toma de decisiones fundamentadas y la capacidad de adaptación a contextos cambiantes.</p>\n<p>En este sentido, la evaluación no se limita a la valoración del producto final, sino que incorpora instrumentos que permiten analizar el proceso de trabajo, la evolución del alumnado y su implicación en el desarrollo del proyecto.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-movq9qlq-ramc8nq38</odePageId>
+  <odeParentPageId>page-movq9qlp-19ss6ve5c</odeParentPageId>
+  <pageName>Instrumentos de evaluación: RÚBRICA</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación: RÚBRICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación: RÚBRICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Instrumentos de evaluación: RÚBRICA</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-movq9qlq-ramc8nq38</odePageId>
+      <odeBlockId>block-1778004487616-csgam8rfa</odeBlockId>
+      <blockName>RÚBRICA</blockName>
+      <iconName>activity</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-movq9qlq-ramc8nq38</odePageId>
+          <odeBlockId>block-1778004487616-csgam8rfa</odeBlockId>
+          <odeIdeviceId>idevice-1778004487615-d02crgqpp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La rúbrica constituye el instrumento principal de evaluación y permite valorar de manera estructurada y objetiva tanto el resultado final del proyecto como el proceso seguido para su elaboración.</p>
+<p>Esta se aplicará durante la fase de desarrollo (evaluación formativa) y en la entrega final del proyecto (evaluación sumativa).</p>
+<p>La evaluación mediante rúbrica se realizará a partir de:</p>
+<p>-        La observación directa del trabajo en el aula</p>
+<p>-        La revisión de los archivos digitales entregados (estructura organización y nomenclatura)</p>
+<p>-        El análisis del resultado final</p>
+<p>-        Y la exposición y defensa oral del proyecto.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778004487615-d02crgqpp","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La rúbrica constituye el instrumento principal de evaluación y permite valorar de manera estructurada y objetiva tanto el resultado final del proyecto como el proceso seguido para su elaboración.</p>\n<p>Esta se aplicará durante la fase de desarrollo (evaluación formativa) y en la entrega final del proyecto (evaluación sumativa).</p>\n<p>La evaluación mediante rúbrica se realizará a partir de:</p>\n<p>-        La observación directa del trabajo en el aula</p>\n<p>-        La revisión de los archivos digitales entregados (estructura organización y nomenclatura)</p>\n<p>-        El análisis del resultado final</p>\n<p>-        Y la exposición y defensa oral del proyecto.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-movq9qlq-ramc8nq38</odePageId>
+      <odeBlockId>block-1778006477283-sshq8o66c</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-movq9qlq-ramc8nq38</odePageId>
+          <odeBlockId>block-1778006477283-sshq8o66c</odeBlockId>
+          <odeIdeviceId>idevice-1778006477282-nz86ulhwp</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1778006477282-nz86ulhwp" title="" href="{{context_path}}/content/resources/criterios calif.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/criterios calif.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778006477282-nz86ulhwp","img_0":{"img":"{{context_path}}/content/resources/criterios calif.jpg","thumbnail":"{{context_path}}/content/resources/criterios calif.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-movq9qls-jiyi9uakr</odePageId>
+  <odeParentPageId>page-movq9qlp-19ss6ve5c</odeParentPageId>
+  <pageName>Instrumentos de evaluación: DIARIO DE PROCESO</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación: DIARIO DE PROCESO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación: DIARIO DE PROCESO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-movq9qls-jiyi9uakr</odePageId>
+      <odeBlockId>block-1778006619836-cajf5svgf</odeBlockId>
+      <blockName>DIARIO DE PROCESO</blockName>
+      <iconName>diary_alt</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-movq9qls-jiyi9uakr</odePageId>
+          <odeBlockId>block-1778006619836-cajf5svgf</odeBlockId>
+          <odeIdeviceId>idevice-1778006619835-k652ryzw6</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El diario de proceso es un instrumento de evaluación continua que permite documentar el desarrollo del proyecto desde una perspectiva reflexiva. Su finalidad es recoger evidencias sobre la organización del trabajo, la toma de decisiones y el aprendizaje generado durante el proceso.</p>
+<p>Este instrumento resulta fundamental en un proyecto basado en metodologías colaborativas, ya que permite acceder a aspectos que no son directamente observables en el producto final.</p>
+<p>Este instrumento se aplicará a lo largo de todas las fases del proyecto con entregas periódicas (semanales o por fases).</p>
+<p>Para ello, el alumnado deberá registrar de forma estructurada:</p>
+<p>Actividades realizadas<br />Problemas encontrados<br />Decisiones adoptadas y su justificación<br />Aprendizajes derivados del trabajo en equipo<br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778006619835-k652ryzw6","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El diario de proceso es un instrumento de evaluación continua que permite documentar el desarrollo del proyecto desde una perspectiva reflexiva. Su finalidad es recoger evidencias sobre la organización del trabajo, la toma de decisiones y el aprendizaje generado durante el proceso.</p>\n<p>Este instrumento resulta fundamental en un proyecto basado en metodologías colaborativas, ya que permite acceder a aspectos que no son directamente observables en el producto final.</p>\n<p>Este instrumento se aplicará a lo largo de todas las fases del proyecto con entregas periódicas (semanales o por fases).</p>\n<p>Para ello, el alumnado deberá registrar de forma estructurada:</p>\n<p>Actividades realizadas<br />Problemas encontrados<br />Decisiones adoptadas y su justificación<br />Aprendizajes derivados del trabajo en equipo<br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-movq9qlt-a8tieymnj</odePageId>
+  <odeParentPageId>page-movq9qlp-19ss6ve5c</odeParentPageId>
+  <pageName>Instrumentos de evaluación: COEVALUACIÓN y AUTOEVALUACIÓN</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación: COEVALUACIÓN y AUTOEVALUACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación: COEVALUACIÓN y AUTOEVALUACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-movq9qlt-a8tieymnj</odePageId>
+      <odeBlockId>block-1778006704798-34hdqz1jq</odeBlockId>
+      <blockName>COEVALUACIÓN y AUTOEVALUACIÓN</blockName>
+      <iconName>collaborative</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-movq9qlt-a8tieymnj</odePageId>
+          <odeBlockId>block-1778006704798-34hdqz1jq</odeBlockId>
+          <odeIdeviceId>idevice-1778006704798-it0hmh3dt</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La coevaluación y la autoevaluación permiten incorporar la perspectiva del propio alumnado en el proceso evaluativo, especialmente en lo relativo al trabajo colaborativo.</p>
+<p>Este instrumento facilita la valoración de aspectos como la implicación individual, el intercambio de conocimientos y la gestión del trabajo en equipo, difíciles de medir únicamente mediante la observación docente.</p>
+<p>Estas se aplicarán en dos momentos, al finalizar la fase de investigación (evaluación intermedia) y al finalizar el proyecto (evaluación final).<br />Para ello, se emplearán cuestionarios estructurados que incluirán escalas de valoración y preguntas abiertas de reflexión.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778006704798-it0hmh3dt","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La coevaluación y la autoevaluación permiten incorporar la perspectiva del propio alumnado en el proceso evaluativo, especialmente en lo relativo al trabajo colaborativo.</p>\n<p>Este instrumento facilita la valoración de aspectos como la implicación individual, el intercambio de conocimientos y la gestión del trabajo en equipo, difíciles de medir únicamente mediante la observación docente.</p>\n<p>Estas se aplicarán en dos momentos, al finalizar la fase de investigación (evaluación intermedia) y al finalizar el proyecto (evaluación final).<br />Para ello, se emplearán cuestionarios estructurados que incluirán escalas de valoración y preguntas abiertas de reflexión.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-movq9qlt-a8tieymnj</odePageId>
+      <odeBlockId>block-1778322932187-ps8ic8ylv</odeBlockId>
+      <blockName>Instrucciones</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-movq9qlt-a8tieymnj</odePageId>
+          <odeBlockId>block-1778322932187-ps8ic8ylv</odeBlockId>
+          <odeIdeviceId>idevice-1778322932186-bkngfu9b9</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Lee cada afirmación y valora el grado en que se cumple utilizando la siguiente escala:</p>
+<p>1 = Totalmente en desacuerdo<br />2 = En desacuerdo<br />3 = Ni de acuerdo ni en desacuerdo<br />4 = De acuerdo<br />5 = Totalmente de acuerdo</p>
+<p>Contesta con honestidad. Este cuestionario no busca penalizar, sino comprender cómo ha sido el proceso de trabajo.</p>
+<p><img src="{{context_path}}/content/resources/BLOQUE 1.jpg" width="762" height="658" alt="" /><br /></p>
+<p><img src="{{context_path}}/content/resources/BLOQUE 2.jpg" width="765" height="535" alt="" /></p>
+<p><br /> </p>
+<p> </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778322932186-bkngfu9b9","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Lee cada afirmación y valora el grado en que se cumple utilizando la siguiente escala:</p>\n<p>1 = Totalmente en desacuerdo<br />2 = En desacuerdo<br />3 = Ni de acuerdo ni en desacuerdo<br />4 = De acuerdo<br />5 = Totalmente de acuerdo</p>\n<p>Contesta con honestidad. Este cuestionario no busca penalizar, sino comprender cómo ha sido el proceso de trabajo.</p>\n<p><img src=\"{{context_path}}/content/resources/BLOQUE 1.jpg\" width=\"762\" height=\"658\" alt=\"\" /><br /></p>\n<p><img src=\"{{context_path}}/content/resources/BLOQUE 2.jpg\" width=\"765\" height=\"535\" alt=\"\" /></p>\n<p><br /> </p>\n<p> </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-movq9qlp-ux8fqowsl</odePageId>
+  <odeParentPageId>page-movq9qlp-mtgxu9b04</odeParentPageId>
+  <pageName>Protección de datos y garantías digitales</pageName>
+  <odeNavStructureOrder>33</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos y garantías digitales</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos y garantías digitales</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-movq9qlp-ux8fqowsl</odePageId>
+      <odeBlockId>block-1778322297766-i6wqxe2yt</odeBlockId>
+      <blockName></blockName>
+      <iconName>alert</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-movq9qlp-ux8fqowsl</odePageId>
+          <odeBlockId>block-1778322297766-i6wqxe2yt</odeBlockId>
+          <odeIdeviceId>idevice-1778322297764-ncpxgegg5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Protección de datos y y garantías de derechos digitales.jpg" width="800" height="2000" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778322297764-ncpxgegg5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Protección de datos y y garantías de derechos digitales.jpg\" width=\"800\" height=\"2000\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-movq9qlu-1n5zmhbro</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>WEBGRAFÍA Y RECURSOS</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>WEBGRAFÍA Y RECURSOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>WEBGRAFÍA Y RECURSOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-movq9qlu-1n5zmhbro</odePageId>
+      <odeBlockId>block-1778005484143-jh9jpraqa</odeBlockId>
+      <blockName>Enlace a Symbaloo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-movq9qlu-1n5zmhbro</odePageId>
+          <odeBlockId>block-1778005484143-jh9jpraqa</odeBlockId>
+          <odeIdeviceId>idevice-1778005484142-504mks0lf</odeIdeviceId>
+          <odeIdeviceTypeName>udl-content</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-udlContent exe-udlContent-engagement"><section class="exe-udlContent-block js-hidden"><header class="exe-udlContent-header"><h2 style="display:none;">Symbaloo</h2></header><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p><img src="{{context_path}}/content/resources/QR SYMBALOO.jpg" width="297" height="302" alt="" title=""><a href="https://maria82.symbaloo.com/home/mix/13eOcXKX8C">Symbaloo</a></p></div></div></section></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-movq9qlu-9r07dnjzb</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>CRÉDITOS</pageName>
+  <odeNavStructureOrder>12</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CRÉDITOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CRÉDITOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-movq9qlu-9r07dnjzb</odePageId>
+      <odeBlockId>block-1777992442089-sqm9j8mho</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-movq9qlu-9r07dnjzb</odePageId>
+          <odeBlockId>block-1777992442089-sqm9j8mho</odeBlockId>
+          <odeIdeviceId>idevice-1777992442083-b1z66unki</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">Tandem Creativo</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">Proyecto colaborativo para alumnado de 1º CFGS de Ilustración </span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">María Sánchez Rivas</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
